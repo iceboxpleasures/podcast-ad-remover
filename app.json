@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Podcast Ad Remover",
+    "slug": "podcast-ad-remover",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.podcastadremover.app",
+      "infoPlist": { "UIBackgroundModes": ["audio"] }
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#0f0f0f" },
+      "package": "com.podcastadremover.app"
+    },
+    "plugins": [["expo-av", { "microphonePermission": false }]]
+  }
+}
